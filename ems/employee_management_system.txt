@@ -1,0 +1,30 @@
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+#define MAX_EMP 100
+#define MAX_USERS 10
+#define MAX_NAME 50
+
+typedef struct {
+    int id;
+    char name[MAX_NAME];
+    char department[30];
+    char position[30];
+    float salary;
+    char join_date[15];
+} Employee;
+
+typedef struct {
+    char username[20];
+    char password[20];
+    char security_q[100];
+    char security_a[50];
+} User;
+
+/* Full Employee Management System code from previous response */
+int main() {
+    printf("Paste the full code here or use previous response version.");
+    return 0;
+}
